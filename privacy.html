@@ -33,7 +33,7 @@
     <div class="badge">☾</div>
     <h1>Privacy Policy</h1>
     <p class="sub">Mishkat — Prayer Times, Qibla &amp; Quran</p>
-    <p class="sub">Last updated: June 8, 2026</p>
+    <p class="sub">Last updated: December 7, 2026</p>
   </header>
 
   <div class="card">
@@ -41,13 +41,16 @@
        In plain terms:</p>
     <p>
       <span class="tag">No account</span>
-      <span class="tag">No tracking</span>
+      <span class="tag">No advertising tracking</span>
       <span class="tag">No ads</span>
-      <span class="tag">No analytics</span>
+      <span class="tag">Anonymous analytics</span>
       <span class="tag">No data sold</span>
     </p>
-    <p><strong>Mishkat does not collect, store, or share any personal information with the
-       developer.</strong> The app has no user accounts and no developer-operated backend.</p>
+  <p><strong>Mishkat does not require a Mishkat account, sell your data, or use advertising
+       trackers.</strong> Most worship data stays on your device or, if you enable sync, in your
+       own private cloud storage. Anonymous, privacy-preserving product events are processed by
+       TelemetryDeck to help improve the app. Shared group features transmit only the information
+       you deliberately add to a group.</p>
   </div>
 
   <h2>Location</h2>
@@ -59,32 +62,56 @@
         search an area, the map region is sent to the OpenStreetMap Overpass service to retrieve
         nearby places. This request is not linked to your identity and is not used for tracking.</li>
   </ul>
-  <p>You can deny or revoke location access at any time in iOS Settings; you can still enter a
-     city manually to get prayer times.</p>
+  <p>You can deny or revoke location access at any time in your device settings; you can still
+     enter a city manually to get prayer times.</p>
 
   <h2>Notifications</h2>
   <p>Prayer reminders are delivered as <strong>local notifications</strong> scheduled on your
      device. No push servers and no personal data are involved.</p>
 
-  <h2>iCloud Sync</h2>
-  <p>If you are signed into iCloud, your own settings, bookmarks and progress may sync across your
-     devices using Apple's iCloud (key‑value storage). This data stays within your private iCloud
-     account; the developer has no access to it. You can disable it in iOS Settings → iCloud.</p>
+  <h2>Optional Cloud Sync &amp; Backup</h2>
+  <p>On iOS, settings, bookmarks and progress may sync through your private iCloud account. On
+     Android, you can separately enable record sync to a private Google Drive app-data folder that
+     only Mishkat can access; Mishkat cannot read any of your other Drive files. Android may also
+     restore eligible settings through the operating system's encrypted app backup. These features
+     are optional, governed by your cloud provider, and can be disabled from the app or your device
+     account settings.</p>
+
+  <h2>Shared Khatmah Groups</h2>
+  <p>If you choose to create or join a shared khatmah group, Mishkat sends the group details you
+     provide — such as its name, dedication, display name and claimed juz — to the shared group
+     service so other participants can see the same circle. Android uses a Firebase anonymous
+     identifier for this feature; it is created only when you first use a shared group and is not a
+     Mishkat sign-in. Full prayer logs, location and Quran reading history are not included. If you
+     turn on the optional circle pulse, the group receives your display name, today's prayer count,
+     streak and whether you fasted today. If you share a mosque profile, its name and iqama settings
+     are also visible to the group. You can stop sharing a pulse or mosque profile, release your juz,
+     or leave the circle in the app; group owners can delete the circle. You may also contact us to
+     request removal of residual shared-group data.</p>
 
   <h2>Purchases</h2>
-  <p>The optional one‑time premium unlock and tips are processed by Apple through the App Store.
-     Mishkat never sees your payment details. Purchase validation is handled on‑device via Apple's
-     StoreKit.</p>
+  <p>The optional one-time premium unlock is processed by Apple through the App Store on iOS, or by
+     Google through Google Play on Android, where optional tips are processed the same way. Mishkat never sees your payment details.
+     Purchase validation is handled by the relevant store.</p>
 
   <h2>Third‑Party Services &amp; Content</h2>
   <p>To deliver certain features, the app may request data from these services. Requests contain
      only what is needed for the feature (e.g. a map region or a Quran verse reference) and never
      personal identifiers:</p>
   <ul>
-    <li><strong>OpenStreetMap (Overpass API)</strong> — nearby places search.</li>
-    <li><strong>Apple Maps / MapKit</strong> — map display, governed by Apple's privacy policy.</li>
+    <li><strong>OpenStreetMap</strong> — map display on Android and nearby places search through
+        the Overpass API.</li>
+    <li><strong>Apple Maps / MapKit</strong> — map display on iOS, governed by Apple's privacy
+        policy.</li>
+    <li><strong>Apple iCloud / Google Drive</strong> — optional private sync and platform backup,
+        governed by the account provider.</li>
+    <li><strong>Firebase Authentication &amp; Firestore</strong> — anonymous identity and shared
+        group data only when you use shared khatmah features.</li>
     <li><strong>Quran.com &amp; AlQuran.cloud APIs</strong> — Quran translations, tafsir and word‑by‑word data.</li>
     <li><strong>Public audio CDNs</strong> — Quran recitation audio you choose to stream or download.</li>
+    <li><strong>TelemetryDeck</strong> — anonymous product events such as opening a feature;
+        events do not include your prayer times, location, worship records, Quran activity, or
+        account information.</li>
   </ul>
   <p>Bundled content is used under its own licence: the Quran text is the
      <a href="https://tanzil.net">Tanzil</a> Uthmani text, used unmodified under
